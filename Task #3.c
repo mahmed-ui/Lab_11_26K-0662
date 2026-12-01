@@ -98,7 +98,7 @@ int main(){
         i++;
     }
     printf("\nCharacter %d has highest power score.\n",best+1);
-    printf("Chracter name is %29s.\n",ch[best].name);
+    printf("Chracter name is %s.\n",ch[best].name);
     printf("Character score is %.2f.\n",ch[best].powerScore);
 
     int warriors=0,mages=0,archers=0;
