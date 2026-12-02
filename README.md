@@ -1,4 +1,4 @@
-# Programming Lab 11: Structures and Dynamic Memory Allocation
+# Lab 11: Structures and Dynamic Memory Allocation
 
 **Course:** Programming Fundamentals, BSCS, FAST-NUCES Karachi
 **Lab:** 11
